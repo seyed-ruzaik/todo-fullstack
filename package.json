@@ -1,0 +1,10 @@
+{
+  "name": "todo-fullstack",
+  "private": true,
+  "workspaces": ["apps/server", "apps/web"],
+  "scripts": {
+    "dev": "npm run dev -w apps/server & npm run dev -w apps/web",
+    "build": "npm run build -w apps/server && npm run build -w apps/web",
+    "start": "npm run start -w apps/server"
+  }
+}
